@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8">
+    <title>Shows e Atrações – Encontrão 2025</title>
+    <link rel="stylesheet" href="../css/stilu.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+        <div class="container">
+          <a class="navbar-brand fw-bold text-warning" href="site.html">🏁 Encontrão 2025</a>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a href="site.html" class="nav-link">Início</a></li>
+              <li class="nav-item"><a href="show.html" class="nav-link active text-warning">Atrações</a></li>
+              <li class="nav-item"><a href="inscricao.html" class="nav-link">Inscrições</a></li>
+              <li class="nav-item"><a href="sobre.html" class="nav-link">Sobre</a></li>
+              <li class="nav-item"><a href="regras.html" class="nav-link">Regras</a></li>
+              <li class="nav-item"><a href="ticket.html" class="nav-link">Ticket</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+ 
+    <main class="container py-5">
+      <h2 class="text-danger fw-bold text-center mb-4">Shows e Atrações</h2>
+      <h2 class="text-danger fw-bold text-center mt-5">Cronograma de Shows</h2>
+      <div class="container mb-4 mt-4">
+        <div class="row g-3">
+          <div class="col-md-4">
+            <input type="text" id="pesquisaShow" class="form-control" placeholder="Pesquisar shows...">
+          </div>
+          <div class="col-md-4">
+            <select id="ordenarNome" class="form-control">
+              <option value="">Ordenar por Nome</option>
+              <option value="az">A → Z</option>
+              <option value="za">Z → A</option>
+            </select>
+          </div>
+
+          <div class="col-md-4">
+            <select id="ordenarHorario" class="form-control">
+              <option value="">Ordenar por Horário</option>
+              <option value="cresc">Mais cedo → Mais tarde</option>
+              <option value="desc">Mais tarde → Mais cedo</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div id="listaShows" class="list-group"></div>
+
+      <div class="container mt-5">
+        <h4 class="text-center text-warning">⭐ Shows Favoritos</h4>
+        <ul id="favoritosLista" class="list-group"></ul>
+      </div>
+
+    </main>
+
+    <footer class="bg-dark text-center text-white py-3">
+      <p>© 2025 Encontrão de Carros Antigos</p>
+    </footer>
+
+    <script src="../java/show.js"></script>
+
+  </body>
+</html>
